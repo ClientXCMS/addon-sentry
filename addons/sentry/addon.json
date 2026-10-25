@@ -4,8 +4,8 @@
     "uuid": "sentry",
     "version": "1.0",
     "author": {
-        "name": "MartinDev",
-        "email": "martin@clientxcms.com"
+        "name": "CLIENTXCMS",
+        "email": "contact@clientxcms.com"
     },
     "providers": [
         "App\\Addons\\Sentry\\SentryServiceProvider"
