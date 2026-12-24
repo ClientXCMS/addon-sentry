@@ -2,7 +2,7 @@
     "name": "Sentry",
     "description": "Sentry addon",
     "uuid": "sentry",
-    "version": "1.0",
+    "version": "1.1",
     "author": {
         "name": "CLIENTXCMS",
         "email": "contact@clientxcms.com"
