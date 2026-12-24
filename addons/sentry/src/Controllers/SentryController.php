@@ -10,17 +10,22 @@
 namespace App\Addons\Sentry\Controllers;
 
 use App\Helpers\EnvEditor;
+use App\Models\Admin\Permission;
 use Illuminate\Http\Request;
 
 class SentryController extends \App\Http\Controllers\Controller
 {
     public function index()
     {
+        staff_aborts_permission(Permission::MANAGE_EXTENSIONS);
+
         return view('sentry_admin::index');
     }
 
     public function store(Request $request)
     {
+        staff_aborts_permission(Permission::MANAGE_EXTENSIONS);
+
         $validated = $request->validate([
             'dsn' => 'required|url|string',
             'traces_sample_rate' => 'required|numeric',
