@@ -21,7 +21,7 @@
 
             <div class="grid grid-cols-3 gap-4">
                 <div class="col-span-3">
-                    @include('admin/shared/password', ['name' => 'dsn', 'label' => __('sentry::admin.fields.dsn'), 'value' => env('SENTRY_LARAVEL_DSN')])
+                    @include('admin/shared/password', ['name' => 'dsn', 'label' => __('sentry::admin.fields.dsn'), 'savedSecret' => filled(config('sentry.dsn')), 'clearable' => false, 'help' => filled(config('sentry.dsn')) && ! class_exists(\App\Support\SecretInput::class) ? __('sentry::admin.dsn_saved') : null])
                 </div>
                 <div>
                     @include('admin/shared/input', ['name' => 'environment', 'label' => __('sentry::admin.fields.environment'), 'value' => env('SENTRY_ENVIRONMENT', env('APP_ENV'))])

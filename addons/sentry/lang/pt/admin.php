@@ -10,6 +10,7 @@ return [
     'title' => 'Sentinela',
     'description' => 'Configurar o serviço de monitoramento de erros Sentry.',
     'saved' => 'As configurações foram salvas com sucesso.',
+    'dsn_saved' => 'Um valor está guardado. Deixe vazio para o manter.',
     'fields' => [
         'dsn' => 'DSN',
         'sample_rate' => 'Taxa de amostragem',

@@ -10,6 +10,7 @@ return [
     'title' => 'Sentinella',
     'description' => 'Configurare il servizio di monitoraggio degli errori Sentry.',
     'saved' => 'Le impostazioni sono state salvate con successo.',
+    'dsn_saved' => 'Un valore è salvato. Lascia vuoto per mantenerlo.',
     'fields' => [
         'dsn' => 'DSN',
         'sample_rate' => 'Frequenza di campionamento',

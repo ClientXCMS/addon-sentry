@@ -10,6 +10,7 @@ return [
     'title' => 'Schildwacht',
     'description' => 'Configureer de Sentry-foutbewakingsservice.',
     'saved' => 'De instellingen zijn succesvol opgeslagen.',
+    'dsn_saved' => 'Er is een waarde opgeslagen. Laat leeg om deze te behouden.',
     'fields' => [
         'dsn' => 'DSN',
         'sample_rate' => 'Bemonsteringsfrequentie',
