@@ -11,11 +11,17 @@ namespace App\Addons\Sentry;
 
 use App\Addons\Sentry\Controllers\SentryController;
 use App\Extensions\BaseAddonServiceProvider;
+use App\Models\Admin\Permission;
 use App\Services\SettingsService;
 
 class SentryServiceProvider extends BaseAddonServiceProvider
 {
     protected string $uuid = 'sentry';
+
+    protected function adminPermission(): string
+    {
+        return Permission::MANAGE_EXTENSIONS;
+    }
 
     public function register() {}
 
@@ -32,7 +38,7 @@ class SentryServiceProvider extends BaseAddonServiceProvider
             });
         /** @var SettingsService $settings */
         $settings = $this->app->make('settings');
-        $settings->addCardItem('extensions', 'sentry', 'sentry::admin.title', 'sentry::admin.description', 'bi bi-shield-check', [SentryController::class, 'index']);
+        $settings->addCardItem('extensions', 'sentry', 'sentry::admin.title', 'sentry::admin.description', 'bi bi-shield-check', [SentryController::class, 'index'], Permission::MANAGE_EXTENSIONS);
 
     }
 }

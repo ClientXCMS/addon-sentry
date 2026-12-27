@@ -10,6 +10,7 @@ return [
     'title' => 'Wachposten',
     'description' => 'Konfigurieren Sie den Sentry-Fehlerüberwachungsdienst.',
     'saved' => 'Die Einstellungen wurden erfolgreich gespeichert.',
+    'dsn_saved' => 'Ein Wert ist gespeichert. Leer lassen, um ihn beizubehalten.',
     'fields' => [
         'dsn' => 'DSN',
         'sample_rate' => 'Abtastrate',

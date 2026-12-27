@@ -10,6 +10,7 @@ return [
     'title' => '哨兵',
     'description' => '配置Sentry错误监控服务。',
     'saved' => '设置已成功保存。',
+    'dsn_saved' => '已保存一个值。留空则保留该值。',
     'fields' => [
         'dsn' => '数据服务网络',
         'sample_rate' => '采样率',

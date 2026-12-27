@@ -10,6 +10,7 @@ return [
     'title' => 'Sentry',
     'description' => 'Configurez le service de surveillance des erreurs Sentry.',
     'saved' => 'Les paramètres ont été enregistrés avec succès.',
+    'dsn_saved' => 'Une valeur est enregistrée. Laissez vide pour la garder.',
     'fields' => [
         'dsn' => 'DSN',
         'sample_rate' => 'Taux d\'échantillonnage',
